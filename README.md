@@ -71,6 +71,7 @@ Same input → same output → reproducibility.
 
 GitHub renders Mermaid automatically.
 
+```mermaid
 flowchart TD
   A[Governance SSOT] -->|defines rules| B[Translator]
   C[Task SSOT] -->|defines run| B
